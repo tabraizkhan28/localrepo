@@ -1,0 +1,1 @@
+print("tabraiz is a good man")
